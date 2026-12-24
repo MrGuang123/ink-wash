@@ -1,0 +1,8 @@
+{
+  "name": "ink-wash",
+  "displayName": "淡墨烟雨 (Ink Wash)",
+  "description": "Paired Light (淡墨烟雨) and Dark (泼墨夜阑) Chinese ink-wash (Sumi-e / Shanshui) themes with CSS-animated SVG wallpapers for Home and Chat, and high-contrast traditional pigment syntax highlighting.",
+  "version": "1.0.0",
+  "author": "ytg",
+  "logo": "assets/logo.svg"
+}

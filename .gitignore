@@ -1,0 +1,19 @@
+# OS & Finder files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# Archives & temp files
+*.zip
+*.tar.gz
+*.bak
+*.tmp
+*.swp
+*~
+
+# Editors
+.vscode/
+.idea/
